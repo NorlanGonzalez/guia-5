@@ -1,0 +1,10 @@
+<h1>Welcome to the Wellcome Page</h1>
+
+<p>Here are the days of the week:</p>
+<ul>
+  <% @dias_semana.each do |dia| %>
+    <li><%= dia %></li>
+  <% end %>
+</ul>
+
+<p>To see more, visit the <a href="<%= hash_path %>">Hash page</a>.</p>
